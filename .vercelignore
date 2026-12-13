@@ -1,0 +1,12 @@
+node_modules/
+.test-output/
+tests/
+dist/
+game.js
+街球热浪.html
+动作预览.mp4
+街头节拍试听.wav
+球员造型对比.png
+*.md
+.env*
+.DS_Store

@@ -1,0 +1,20 @@
+{
+  "name": "street-rush",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --loader:.svg=text --minify --format=iife --target=es2020 --outfile=game.js && node scripts/standalone.mjs",
+    "dev": "esbuild src/main.ts --bundle --loader:.svg=text --format=iife --target=es2020 --outfile=game.js --servedir=. --serve=127.0.0.1:5173",
+    "test": "esbuild tests/match.ts --bundle --platform=node --format=esm --outfile=tests/run.mjs && node tests/run.mjs",
+    "test:browser": "node tests/flow.mjs && node tests/standalone.mjs && node tests/complete.mjs",
+    "test:music": "node tests/music.mjs",
+    "test:art": "node tests/art.mjs && node tests/art.mjs --cpu",
+    "test:motion": "node tests/motion.mjs && node tests/motion.mjs --cpu"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.56.1",
+    "typescript": "5.9.3"
+  }
+}

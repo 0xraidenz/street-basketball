@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+tests/run.mjs
+.test-output/
+.env*
+dist/
+/game.js
+/街球热浪.html
+/动作预览.mp4
+/街头节拍试听.wav
+.vercel

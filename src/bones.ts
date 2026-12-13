@@ -1,0 +1,17 @@
+export const enum Bone {
+  Body,
+  Hips,
+  Neck,
+  Head,
+  Hair,
+  Thigh,
+  Calf,
+  Shoe,
+  Arm,
+  Forearm,
+  Hand,
+  Fingers,
+  Second = 7,
+  Ball = 19,
+  Count = 20,
+}
